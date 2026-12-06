@@ -1,4 +1,4 @@
-# Koyomi 暦
+# Nagori 名残
 
 A hand-printed daily planner for iPhone, built around the Japanese almanac: the 72 microseasons, ma (space left open on purpose), kaizen, ichigo ichie and wabi-sabi habits.
 
